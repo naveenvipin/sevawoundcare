@@ -1,0 +1,4 @@
+# SOFT LAUNCH — site is not public yet.
+# At public launch, replace this file with robots-PUBLIC-LAUNCH.txt
+User-agent: *
+Disallow: /

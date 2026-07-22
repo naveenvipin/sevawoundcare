@@ -1,0 +1,137 @@
+/* Seva Wound Care — access gate styles.
+   Standalone so the gate renders correctly even before the main
+   stylesheet has loaded. Delete alongside gate.js at public launch. */
+
+#swc-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(900px 480px at 78% -8%, rgba(79,179,171,.20), transparent 62%),
+    radial-gradient(680px 380px at 8% 106%, rgba(232,149,28,.16), transparent 60%),
+    #FBF8F2;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  visibility: visible !important;
+}
+
+.swc-gate-card {
+  width: min(430px, 100%);
+  background: #fff;
+  border: 1px solid #E2DACB;
+  border-radius: 22px;
+  padding: 40px 34px 30px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(11,74,34,.07), 0 20px 56px rgba(11,74,34,.13);
+}
+
+.swc-gate-mark {
+  width: 88px;
+  height: auto;
+  margin: 0 auto 18px;
+  display: block;
+}
+
+.swc-gate-eyebrow {
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #E8951C;
+  margin: 0 0 10px;
+}
+
+#swc-gate h1 {
+  font-family: Fraunces, Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #0B4A22;
+  line-height: 1.2;
+  margin: 0 0 10px;
+}
+
+.swc-gate-sub {
+  font-size: .94rem;
+  color: #5C6B63;
+  line-height: 1.55;
+  margin: 0 0 24px;
+}
+
+.swc-gate-label {
+  display: block;
+  text-align: left;
+  font-size: .82rem;
+  font-weight: 600;
+  color: #16211C;
+  margin-bottom: 6px;
+}
+
+#swc-gate-input {
+  width: 100%;
+  font-family: inherit;
+  font-size: 1rem;
+  color: #16211C;
+  padding: .78rem .9rem;
+  border: 1.5px solid #E2DACB;
+  border-radius: 10px;
+  background: #FBF8F2;
+  box-sizing: border-box;
+  transition: border-color .16s ease, box-shadow .16s ease;
+}
+#swc-gate-input:focus {
+  outline: none;
+  border-color: #10827E;
+  box-shadow: 0 0 0 3px rgba(79,179,171,.22);
+}
+
+.swc-gate-err {
+  font-size: .86rem;
+  color: #C0392B;
+  text-align: left;
+  margin: 8px 0 0;
+}
+
+.swc-gate-btn {
+  width: 100%;
+  margin-top: 16px;
+  font-family: inherit;
+  font-size: .97rem;
+  font-weight: 600;
+  color: #fff;
+  background: #0B4A22;
+  border: none;
+  border-radius: 999px;
+  padding: .85rem 1.5rem;
+  cursor: pointer;
+  transition: background-color .18s ease;
+}
+.swc-gate-btn:hover { background: #10827E; }
+.swc-gate-btn:focus-visible { outline: 3px solid #10827E; outline-offset: 3px; }
+
+.swc-gate-foot {
+  font-size: .84rem;
+  color: #8A968F;
+  margin: 22px 0 0;
+  line-height: 1.5;
+}
+.swc-gate-foot a { color: #0B4A22; }
+
+@keyframes swcShake {
+  0%,100% { transform: translateX(0); }
+  20% { transform: translateX(-7px); }
+  40% { transform: translateX(7px); }
+  60% { transform: translateX(-4px); }
+  80% { transform: translateX(4px); }
+}
+.swc-shake { animation: swcShake .34s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .swc-shake { animation: none; }
+}
+
+@media (max-width: 420px) {
+  .swc-gate-card { padding: 32px 24px 26px; }
+  #swc-gate h1 { font-size: 1.32rem; }
+}

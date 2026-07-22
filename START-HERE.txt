@@ -1,0 +1,68 @@
+SEVA WOUND CARE — WEBSITE
+=========================
+Seva Wound Care (DBA) · a service of Seva Health DFW PLLC
+sevawoundcare.com
+
+TO VIEW THE SITE:
+  Double-click index.html. It opens in your browser.
+  Click through the menu - every page works, no internet needed.
+
+  To preview the mobile layout: press F12 (or Cmd+Option+I on Mac),
+  then click the small phone/tablet icon in the panel that opens.
+
+
+WHAT'S NEW IN THIS VERSION:
+  - Headline: "Expert wound care, without leaving home."
+  - Rebranded to Seva Wound Care throughout
+  - Domain, emails updated to sevawoundcare.com
+  - Burn wounds added as a 10th wound type
+  - FIXED: "Refer a Patient" button was dark-on-dark and unreadable
+  - FIXED: hero logo was stretched
+  - FIXED: too much whitespace above the hero text
+  - Logo cleaned up (~900 specks and dark halo removed)
+  - Back-to-top button on every page
+  - Home Health Agencies moved to first position
+  - Blog added: index + 3 full draft articles for you to edit
+  - Testimonials section (placeholders)
+  - Google Reviews section (stubbed for later)
+  - Team section + founder's letter (placeholders) on About
+
+
+PAGES:
+  index.html ............ Homepage
+  wound-care.html ....... All 10 wound types
+  who-we-serve.html ..... Home health / assisted living / patients at home
+  about.html ............ Seva meaning, founder letter, mission, team
+  blog/ ................. Blog index + 3 draft articles
+  service-areas.html .... ~120 cities in 4 tiers
+  insurance.html ........ Medicare & Medicaid, billing
+  referrals.html ........ Provider + self-referral forms
+  faq.html .............. 15 questions
+  contact.html .......... Contact info + form
+  privacy.html .......... DRAFT ONLY - needs an attorney
+  accessibility.html .... Accessibility statement
+
+
+BEFORE YOU PUBLISH - 4 things:
+
+  1. Replace placeholders. Phone and fax show as (000) 000-0000.
+     Full list in README-LAUNCH.md.
+
+  2. The forms don't submit anywhere yet. They need a HIPAA-compliant
+     form service with a signed BAA. Details in README.
+
+  3. privacy.html is a draft, not a legal document. A healthcare
+     attorney needs to review it.
+
+  4. The 3 blog posts are drafts with a yellow "Draft for review"
+     banner at the top. A credentialed clinician should review each
+     one, then delete the banner before publishing.
+
+
+STILL NEEDED FROM YOU:
+  - Founder's letter (About page) - most valuable writing on the site
+  - Clinician photos, names, credentials, bios
+  - Real testimonials (get written permission first)
+  - Office hours
+  - The PSD logo file, for clean final exports
+
